@@ -47,14 +47,6 @@
 
     </LinearLayout>
 
-    <ImageButton
-        android:id="@+id/profile"
-        android:layout_width="45dp"
-        android:layout_height="51dp"
-        tools:layout_editor_absoluteX="-2dp"
-        tools:layout_editor_absoluteY="-2dp"
-        android:src="@drawable/profile_pic"
-        android:scaleType="fitCenter" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

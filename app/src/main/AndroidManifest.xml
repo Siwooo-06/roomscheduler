@@ -12,6 +12,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Roomscheduler">
         <activity
+            android:name=".fifth"
+            android:exported="false" />
+        <activity
+            android:name=".fourth"
+            android:exported="false" />
+        <activity
+            android:name=".third"
+            android:exported="false" />
+        <activity
+            android:name=".second"
+            android:exported="false" />
+        <activity
+            android:name=".ground"
+            android:exported="false" />
+        <activity
+            android:name=".Select_floor"
+            android:exported="false" />
+        <activity
             android:name=".Home"
             android:exported="false" />
         <activity
